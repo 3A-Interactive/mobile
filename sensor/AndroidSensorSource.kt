@@ -70,6 +70,7 @@ class AndroidSensorSource(context: Context) : SensorSource, SensorEventListener 
                     event.values[1],
                     event.values[2]
                 )
+                return
             }
             else -> return
         }
