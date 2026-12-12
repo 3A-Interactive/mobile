@@ -1,4 +1,4 @@
-package sensor
+package com.gyroslash.mobile.sensor
 
 import android.content.Context
 import android.hardware.Sensor
@@ -86,7 +86,5 @@ class AndroidSensorSource(context: Context) : SensorSource, SensorEventListener 
         onSampleCallback?.invoke(sample)
     }
 
-    override fun onAccuracyChanged(sensor: Sensor?, accuracy: Int) {
-        // Şu an işlem gerekmiyor
-    }
+    override fun onAccuracyChanged(sensor: Sensor?, accuracy: Int) {}
 }
